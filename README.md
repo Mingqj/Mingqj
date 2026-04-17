@@ -1,16 +1,28 @@
 ## Hi there 👋
 
-<!--
-**Mingqj/Mingqj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## 🎓 Education
+
+- Ph.D., Nanjing University of Science and Technology (2023–Present)  
+- M.S., Nanjing University of Science and Technology (2021–Present)  
+- B.E., Nanjing University of Information Science and Technology (2017–2021)  
+
+---
+
+## 📄 Publications
+
+- 📄 CVPR 2026  
+- 📄 TMM 2026
+- 📄 ACM MM 2025 
+- 📄 ICCV 2025
+- 🥇 PRCV 2023 – Best Student Paper  
+
+---
+
+## 🚀 Research Interests
+
+- 3D Object Detection  
+- Multimodal Fusion  
+- Model Lightweighting
