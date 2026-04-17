@@ -1,6 +1,4 @@
-## Hi there 👋
-
-
+Hi, I am Mingqian Ji, a Ph.D. student in Computer Science at Nanjing University of Science and Technology. My research focuses on autonomous driving perception, with particular interests in multi-view 3D object detection, multimodal fusion for 3D detection, and model lightweighting. I aim to develop efficient and reliable 3D perception systems for real-world applications, and my work has been published in conferences such as CVPR, ICCV, and ACM MM.
 
 
 ## 🎓 Education
